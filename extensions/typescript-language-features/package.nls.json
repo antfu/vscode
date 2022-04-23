@@ -92,6 +92,10 @@
 		"message": "Suppress parameter name hints on arguments whose text is identical to the parameter name.",
 		"comment": "The text inside the ``` block is code and should not be localized."
 	},
+	"configuration.inlayHints.parameterNames.minCount": {
+		"message": "Only display hints on function calls with more than specifcied number of parameters",
+		"comment": "The text inside the ``` block is code and should not be localized."
+	},
 	"configuration.inlayHints.parameterTypes.enabled": {
 		"message": "Enable/disable inlay hints for implicit parameter types:\n```typescript\n\nel.addEventListener('click', e /* :MouseEvent */ => ...)\n \n```\nRequires using TypeScript 4.4+ in the workspace.",
 		"comment": "The text inside the ``` block is code and should not be localized."

@@ -17,6 +17,7 @@ import FileConfigurationManager, { getInlayHintsPreferences, InlayHintSettingNam
 
 const inlayHintSettingNames = [
 	InlayHintSettingNames.parameterNamesSuppressWhenArgumentMatchesName,
+	InlayHintSettingNames.parameterNamesMinCount,
 	InlayHintSettingNames.parameterNamesEnabled,
 	InlayHintSettingNames.variableTypesEnabled,
 	InlayHintSettingNames.propertyDeclarationTypesEnabled,

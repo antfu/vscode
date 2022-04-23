@@ -289,6 +289,12 @@
           "markdownDescription": "%configuration.inlayHints.parameterNames.suppressWhenArgumentMatchesName%",
           "scope": "resource"
         },
+        "typescript.inlayHints.parameterNames.minCount": {
+          "type": "number",
+          "default": 0,
+          "markdownDescription": "%configuration.inlayHints.parameterNames.minCount%",
+          "scope": "resource"
+        },
         "typescript.inlayHints.parameterTypes.enabled": {
           "type": "boolean",
           "default": false,
@@ -339,6 +345,12 @@
           "type": "boolean",
           "default": true,
           "markdownDescription": "%configuration.inlayHints.parameterNames.suppressWhenArgumentMatchesName%",
+          "scope": "resource"
+        },
+        "javascript.inlayHints.parameterNames.minCount": {
+          "type": "number",
+          "default": 0,
+          "markdownDescription": "%configuration.inlayHints.parameterNames.minCount%",
           "scope": "resource"
         },
         "javascript.inlayHints.parameterTypes.enabled": {
